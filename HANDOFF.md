@@ -13,8 +13,8 @@ The old app and the migration tool live on `chaya-0.4`. Run migration there usin
 reference. The GitHub Pages workflow builds the current app at `webapp/` and that branch’s app at
 `versions/0.4/`. The old app’s examples keep their original URLs.
 
-The v1 example links point at the `v1/` prefix with the same remote filenames. The owner will push both
-branches, upload the migrated examples, and swap the local book files. The phase work stops at the local
-commits.
+The v1 example links point at the `v1/` prefix with the same remote filenames. Both branches are pushed, the
+migrated examples are uploaded, and the local book files are swapped (checked 2026-12-14: all eleven `v1/`
+files match the local copies in `outputs/books/`).
 
 [NOTEBOOK.md](NOTEBOOK.md) records the experiments and public samples. Earlier workflows are in Git history.
