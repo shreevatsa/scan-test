@@ -16,6 +16,9 @@ Required fields are `chaya: 1`, `title`, `types` and `pages`. Optional fields ar
 - `rules` for finding headings, closing lines, verse groups, numbers, notes, and page labels. It can also name
   types used by the reader in `verses.lead_in`, `contents_types`, `captions`, `page_numbers` and `tables`.
 - `stylesheet` for how the book is printed, and `containers` for named structural units.
+- `written_by`, the address of the app version that last saved the file, such as
+  `https://chaya.shreevatsa.net/app/2026.12.15/`. Versions under `/app/` never change, so that app always opens the
+  file. A file without it was written before versions were frozen and opens in `/app/2026.12.15/`.
 - `structure_edited: true` when the structure is edited. Afterwards the processing pipeline runs the rules
   only on request. Reading uses the structure already stored.
 
